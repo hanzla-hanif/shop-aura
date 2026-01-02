@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>smile shop</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin:0;
+      padding: 40;
+    }
+
+    header, section, footer {
+      padding: 40px;
+	  padding-bottom:80px;
+    }
+
+    header {
+      background: #52796f;
+      color: white;
+    }
+
+    nav a {
+      color: rgb(212, 255, 0);
+      margin-right: 15px;
+      text-decoration:solid;
+      font-weight: bold;
+    }
+	
+    .hero {
+      display: flex;
+      gap: 80px;
+      align-items:center;
+      margin-left: 20px;
+    }
+
+    .hero img {
+      max-width: 70%;
+      margin-right: 0px;
+
+    }
+
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+    }
+
+    .product {
+      border: 2px solid #0fb303ff;
+      padding: 50px;
+      text-align: center;
+    }
+
+    .product img {
+      width: 100%;
+      height: 150px;
+      object-fit: contain;
+    }
+  
+  
+/* ====== RESET ====== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* ====== BODY ====== */
+body {
+    background: #f5f6f8;
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* ====== MAIN CARD ====== */
+.container {
+    background: #ffffff;
+    width: 900px;
+    padding: 30px;
+    border-radius: 20px;
+    display: flex;
+    gap: 40px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+    animation: fadeIn 1s ease;
+}
+
+/* ====== LEFT IMAGE ====== */
+.product-image img {
+    width: 350px;
+    transition: transform 0.4s ease;
+}
+
+.product-image img:hover {
+    transform: scale(1.05);
+}
+
+/* ====== RIGHT CONTENT ====== */
+.content h1 {
+    font-size: 36px;
+    color: #2b2b2b;
+    margin-bottom: 15px;
+}
+
+.content p {
+    color: #666;
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+
+/* ====== FEATURES ====== */
+.features {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.features span {
+    color: #444;
+    font-size: 14px;
+}
+
+/* ====== COLORS ====== */
+.colors {
+    margin-bottom: 20px;
+}
+
+.colors div {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    display: inline-block;
+    margin-right: 10px;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.colors div:hover {
+    transform: scale(1.2);
+}
+
+.color1 { background: #6c7aa1; }
+.color2 { background: #333; }
+.color3 { background: #5fa8d3; }
+
+/* ====== PRICE ====== */
+.price {
+    font-size: 28px;
+    font-weight: bold;
+    margin: 20px 0;
+}
+
+/* ====== BUTTON ====== */
+button {
+    padding: 12px 30px;
+    border: none;
+    background: #2f3e46;
+    color: #fff;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.3s ease;
+}
+
+button:hover {
+    background: #354f52;
+    transform: translateY(-3px);
+}
+
+/* ====== ANIMATION ====== */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+</style>
+</head>
+
+
+
+
+
+<!-- Main HEADER  -->
+<header style="background-color: #0b0355e6;">
+  <nav>
+    <div>
+    <a style="font-size: 50px;color: white;"href="index.html">Home</a>
+    <a href="products.html" style="padding-left:700px;padding-right:40px;color: white;font-size: 30px;">Products</a>
+    <a href="cart.html" style="padding:30px;color: white;font-size: 30px;">Cart</a>
+    <a href="admin.html" style="padding:30px;color: white;font-size: 30px;">Admin Page</a>
+    
+    <br><br>
+    <a style="font-size: 25px;border-radius:10px;text-align: center;color: rgb(19, 235, 80);"href="signin.html">Login/Sign up</a>
+    </div>
+  </nav>
+    <h1 style="text-align: center;color: yellow;font-size: 50px;">SHOP-AURA</h1>
+  <nav>
+	<h4  style="text-align: center;">Welcome to our all in one category store</h4> <p  style="text-align: center;">We provide you friendly experience</p><br><hr>
+<br>
+    <a style="background-color: rgba(52, 118, 88, 0.49);border-radius:5px;font-size: 45px;" href="products.html">View Products</a>
+
+	
+</header>
+<!--Video sample as slider-->
+<div style="text-align:center; margin-top:40px;">
+  <video controls autoplay muted playsinline
+         style="width:70%;">
+      <source src="Brand Root _ Multi-Brand Fashion Store _ Sirsa _ Promotional Video ad.mp4" type="video/mp4">
+  </video>
+</div>
+<br>
+<br>
+<hr>
+
+
+<!-- Header below section-->
+<section class="hero" style="background-color: rgb(236, 236, 236);align-items: center;">
+  <div >
+    <h2 style="text-align: top;font-size: 70px;color: #2a77a0ff;">All IN ONE STORE</h2>
+    <p><b>Welcome to shop-Aura,</b></p><p> where comfort meets style.We are a modern shopping platform focused on providing</p><p> high-quality home essentials</p> at affordable prices. Our goal is</p><p>to make online shopping easy, reliable, and enjoyable for everyone.</p><br><br>
+    <a href="shop.html">Shop Now</a>
+  </div>
+  <div>
+    <img style="width:900px;" src="https://i.pinimg.com/736x/bb/04/7a/bb047a56c3e500b9040b436c6719cfcf.jpg">
+  </div>
+</section>
+
+<div class="container" style="background-color: #d4fdeeff;">
+
+  <!-- LEFT -->
+  <div class="product-image">
+      <img src="https://i.pinimg.com/1200x/23/39/99/233999419bf470a300b4ec9dd5d865ea.jpg" alt="nike shoes">
+  </div>
+
+  <!-- RIGHT -->
+  <div class="content">
+      <h1 style="font-size: 30px;font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;">Feel the Air.<br> Own the Streets</h1>
+
+      <p>
+        Step into the future of comfort and style with the new Nike Air.
+      </p>
+
+      <div class="features">
+          <span> Air Force Limited edition</span><br>
+          <span> All-day Comfort</span>
+          
+      </div>
+
+      
+
+      <div class="price">$59</div>
+
+      <button>Add to Cart</button>
+  </div>
+
+</div>
+<!-- Products ki categories-->
+<section style="background-color: rgba(245, 251, 222, 1);">
+  <h2 style="text-align: center;background-color: black;padding-top: 20px;padding-bottom: 20px;border-radius: 10px;color:antiquewhite;font-size:40px;">Our Main Products</h2><br><br>
+
+  <div class="products">
+    <div class="product" style="background-color: white;">
+      <img src="https://i.pinimg.com/1200x/5c/6d/fb/5c6dfb1172484bf42a27793992fcf00f.jpg">
+      <h3 style="font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;">Electronics</h3>
+      <br><p>Available on cheap prices</p>
+    </div>
+
+    <div class="product" style="background-color: white;">
+      <img src="https://i.pinimg.com/1200x/bf/9a/e7/bf9ae7326054fb49adb11a04a17c8e6b.jpg">
+      <h3 style="font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;">A lot of Books</h3>
+      <br><p>National & international authors books</p>
+    </div>
+
+    <div class="product" style="background-color: #f7f9faff;">
+      <img src="https://i.pinimg.com/736x/51/4d/22/514d22430ca8a0badf0598751eef49b8.jpg">
+      <h3 style="font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;">Garments</h3>
+      <br><p>All your favoutite brands are here</p>
+    </div>
+  </div>
+</section>
+<hr>
+<footer style="background-color: #80ccf5ff;">
+  Your visit to our website is encouraging. Hope you will enjoy your journey and come again
+</footer>
+</body>
+</html>

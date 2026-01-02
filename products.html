@@ -1,0 +1,729 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Shop Page</title>
+
+  <!-- Simple CSS  -->
+  <style>
+    body {
+      font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+      margin:0px;
+      
+    }
+	
+    nav a {
+      margin:50px;
+      text-decoration:underline;
+      font-weight: bold;
+    
+    
+    }
+
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 20px;
+    }
+
+    .product {
+      border-width:10px;
+	  border-radius: 10px;
+	  border-color:rgb(255, 255, 255);
+      padding: 0px;
+      text-align: center;
+    
+    }
+
+    .product img {
+      width: 100%;
+      height: 200px;
+      object-fit:contain;
+    
+    }
+
+    footer {
+      margin-top: 100px;
+      border-top: 1px solid #ccc;
+      text-align: center;
+      padding-top: 30px;
+      background-color: rgb(127, 225, 255);
+      border-width: 5px;
+      border-color: brown;
+      
+    }
+  </style>
+</head>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #ffffffff;
+        }
+
+        header {
+            display: grid;
+          
+            align-items: center;
+            padding: 20px 50px;
+            background-color: white;
+            box-shadow: 5px 2px 5px rgba(104, 209, 86, 0.1);
+        }
+
+        .logo {
+            font-size: 30px;
+            font-weight: bold;
+            color: #000000ff;
+        }
+
+        .logo span {
+            color: #ff6600ff;
+        }
+
+        nav {
+            display:flex;
+            gap: 40px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #666;
+            font-size: 25px;
+            transition: color 0.3s;
+        
+        }
+
+
+        nav a:hover {
+            color: #d01919ff;
+        }
+
+        .hero-section {
+            display: flex;
+            align-items: center;
+            
+            padding: 80px 100px;
+            background-color: #f2f2f5ff;
+          
+            position: relative;
+        }
+        
+        .hero-title {
+            position: absolute;
+            top: 50px;
+            left: 50%;
+          text-align: center;
+            transform: translateX(-50%);
+            font-size: 80px;
+            font-weight: bold;
+            color: #45c3d7ff;
+            letter-spacing: 10px;
+            
+        }
+
+        .product-info {
+            flex: 1;
+            max-width: 150px;
+            margin-top: 10px;
+            padding-top: 0px;
+        }
+
+        .product-info h2 {
+            font-size: 32px;
+            color: #1fd464ff;
+            margin-bottom: 10px;
+            font-weight: bold;
+        }
+
+        .product-info p {
+            font-size: 18px;
+            color: #666;
+            margin-bottom: 30px;
+        }
+
+        .buy-btn {
+            background-color: #aedf0dff;
+            color: rgb(255, 255, 255);
+            padding: 30px 50px;
+            
+            border-radius: 50px;
+            font-size: 18px;
+            font-weight: bold;
+
+            text-align: center;
+        }
+
+        .buy-btn:hover {
+            background-color: #1cdf02ff;
+        }
+
+    
+
+        .product-details {
+            flex: 1;
+            max-width: 300px;
+            text-align: center;
+        }
+
+        .price {
+            font-size: 48px;
+            color: #068731ff;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+          
+    </style>
+</head>
+<body>
+  <div>
+  <nav style="background-color: rgba(21, 162, 197, 0.48);">
+    <a href="index.html">HOME</a>
+    <a href="products.html">PRODUCTs</a>
+    <a href="cart.html">Cart</a>
+</nav>
+</div>
+
+    <header style="background-color: #25139cff">
+        <div class="logo"><span>SHOP-AURA</div>
+        
+    </header>
+
+    <section class="hero-section">
+        <div><h1 class="hero-title">LUXURY HOUSE </h1><br><br>
+            <h2>Brand shoes</h2><br>
+            <p>just chill & enjoy </p><br>
+            <button class="buy-btn">BUY NOW</button>
+        </div>
+
+        <div class="container">
+            <img style="width: 500px;margin-left: 200px;margin-top: 20px;" src="https://i.pinimg.com/1200x/bf/b4/7b/bfb47b00ac453a4c484a15971192d4dd.jpg" alt="Red Alpine Jacket">
+        </div>
+
+        <div class="product-details">
+            <div style="text-align: center;">
+                <span class="price">$50</span><br>
+              
+            </div>
+            <p class="description">
+                The Alpine Light Down Series is our highly functional mid-layer for comfortable backcountry activities.
+            </p>
+        </div>
+
+    </section>
+</body>
+</html>
+<body>
+
+<!-- ===== HEADER ===== -->
+<header>
+  <div h1 style="background-color: rgba(13, 104, 95, 1);
+  font-size: 40px;
+  font-weight:bold;
+   font-family:'Berlin Sans FB Demi', Times, serif;border-radius: 10px;border-style: solid;border-color: rgba(169, 176, 236, 1);color:rgba(255, 255, 255, 1);padding-bottom: 40px;padding-top: 30px;text-align: center;"> All in one store, let enjoy our services</h1></div>
+<hr>
+</header>
+<h4 style="font-size: 50px;text-align: center; background: scroll;background-color: rgba(0, 0, 0, 1);color: #c7e62eff;border-radius: 20px;">Here are our products</h4><hr><br><br>
+
+
+
+<!-- ===== PRODUCTS SECTION ===== -->
+<section class="products">
+
+  <div class="product">
+    <img src="https://i.pinimg.com/1200x/0d/3d/6c/0d3d6c64c9d70bf564a6c3bff9f01de9.jpg">
+    <h3>Men's winter clothing</h3>
+    <p>Rs.4999 pkr</p>
+    <br>  
+  <button style="
+    background-color:#2c7be5;
+    color:white;
+    border:none;
+    padding:10px 16px;
+    border-radius:6px;
+    cursor:pointer;
+    font-size:14px;
+  ">Add to cart</button>
+  </div>
+
+  <div class="product">
+    <img src="https://i.pinimg.com/1200x/59/22/34/5922343ce626441349f42b2190a58fc2.jpg">
+    <h3>Captain Levi's wall art</h3>
+    <p>Rs.1499 pkr</p>
+    <br>  
+  <button style="
+    background-color:#2c7be5;
+    color:white;
+    border:none;
+    padding:10px 16px;
+    border-radius:6px;
+    cursor:pointer;
+    font-size:14px;
+  ">Add to cart</button>
+  </div>
+
+  <div class="product">
+    <img src="https://i.pinimg.com/1200x/4b/81/55/4b8155675b91ffa97d2bc99e4f969834.jpg">
+    <h3>Mechanical keyboard</h3>
+    <p>Rs.1500 pkr</p>
+    <br>  
+  <button style="
+    background-color:#2c7be5;
+    color:white;
+    border:none;
+    padding:10px 16px;
+    border-radius:6px;
+    cursor:pointer;
+    font-size:14px;
+  ">Add to cart</button>
+  </div>
+
+
+  <div class="product">
+    <img src="https://i.pinimg.com/1200x/cf/4f/fa/cf4ffa3e896626266f7bfb8ac2c1003c.jpg">
+    <h3>Stylish T-shirt</h3>
+    <p>Rs.999 pkr</p>
+    <br>  
+  <button style="
+    background-color:#2c7be5;
+    color:white;
+    border:none;
+    padding:10px 16px;
+    border-radius:6px;
+    cursor:pointer;
+    font-size:14px;
+  ">Add to cart</button>
+  </div>
+
+  <div class="product">
+    <img src="https://i.pinimg.com/1200x/d7/e6/6b/d7e66b5356cc117777254b85acd7e1e5.jpg">
+    <h3>premium headphone</h3>
+    <p>Rs.3999 pkr</p>
+    <br>  
+  <button style="
+    background-color:#2c7be5;
+    color:white;
+    border:none;
+    padding:10px 16px;
+    border-radius:6px;
+    cursor:pointer;
+    font-size:14px;
+  ">Add to cart</button>
+  </div>
+
+  <div class="product">
+    <img src="https://i.pinimg.com/736x/d2/dc/ff/d2dcff2ecb015434dac79f1771595628.jpg">
+    <h3>Makeup kit</h3>
+    <p>Rs.1499 pkr</p>
+    <br>  
+  <button style="
+    background-color:#2c7be5;
+    color:white;
+    border:none;
+    padding:10px 16px;
+    border-radius:6px;
+    cursor:pointer;
+    font-size:14px;
+  ">Add to cart</button>
+  </div>
+
+  
+  <div class="product">
+    <img src="https://i.pinimg.com/1200x/f7/20/0f/f7200f461fb1d3fa1efb16be186a0925.jpg">
+    <h3>Wireless gamepad</h3>
+    <p>Rs.999 pkr</p>
+    <br>  
+  <button style="
+    background-color:#2c7be5;
+    color:white;
+    border:none;
+    padding:10px 16px;
+    border-radius:6px;
+    cursor:pointer;
+    font-size:14px;
+  ">Add to cart</button>
+  </div>
+
+  <div class="product">
+    <img src="https://i.pinimg.com/1200x/39/d9/d6/39d9d620d911c59cddd87302a2810bc3.jpg">
+    <h3>Atomic Habits </h3>
+    <p>Rs 1499 pkr</p>
+    <br>  
+  <button style="
+    background-color:#2c7be5;
+    color:white;
+    border:none;
+    padding:10px 16px;
+    border-radius:6px;
+    cursor:pointer;
+    font-size:14px;
+  ">Add to cart</button>
+  </div>
+
+  <div class="product">
+    <img src="https://i.pinimg.com/736x/78/37/1c/78371c77f1a3d7f9ded200c18242ae4e.jpg">
+    <h3>Puzzle solving</h3>
+    <p>Rs.399 pkr</p>
+    <br>  
+  <button style="
+    background-color:#2c7be5;
+    color:white;
+    border:none;
+    padding:10px 16px;
+    border-radius:6px;
+    cursor:pointer;
+    font-size:14px;
+  ">Add to cart</button>
+  </div>
+
+  <div class="product">
+    <img src="https://gadgetsea.pk/wp-content/uploads/2024/04/Anker-Nano-Power-Bank-5000MAH-30W-A1259-700x875.webp">
+    <h3>Nano power bank</h3>
+    <p>Rs.6999 pkr</p>
+    <br>  
+  <button style="
+    background-color:#2c7be5;
+    color:white;
+    border:none;
+    padding:10px 16px;
+    border-radius:6px;
+    cursor:pointer;
+    font-size:14px;
+  ">Add to cart</button>
+  </div>
+
+  <div class="product">
+    <img src="https://starcity.pk/wp-content/uploads/2022/03/Dell-Simplicity-15inch-laptop-bag-in-pakistan-1.jpg">
+    <h3>Laptop bag</h3>
+    <p>Rs.3499 pkr</p>
+    <br>  
+  <button style="
+    background-color:#2c7be5;
+    color:white;
+    border:none;
+    padding:10px 16px;
+    border-radius:6px;
+    cursor:pointer;
+    font-size:14px;
+  ">Add to cart</button>
+  </div>
+
+  <div class="product">
+    <img src="https://img.fantaskycdn.com/12e035704d0e36f8dd25b9196f812f2a_900x.jpeg">
+    <h3>Handbag</h3>
+    <p>Rs.1499 pkr</p>
+    <br>  
+  <button style="
+    background-color:#2c7be5;
+    color:white;
+    border:none;
+    padding:10px 16px;
+    border-radius:6px;
+    cursor:pointer;
+    font-size:14px;
+  ">Add to cart</button>
+  </div>
+
+  <div class="product">
+    <img src="https://www.pakbyte.pk/cdn/shop/files/Port-Designs-laptop-bag-sydney_1.jpg?v=1754169168">
+    <h3>Office bag</h3>
+    <p>Rs.4999 pkr</p>
+    <br>  
+  <button style="
+    background-color:#2c7be5;
+    color:white;
+    border:none;
+    padding:10px 16px;
+    border-radius:6px;
+    cursor:pointer;
+    font-size:14px;
+  ">Add to cart</button>
+  </div>
+
+  <div class="product">
+    <img src="https://i.pinimg.com/1200x/d3/97/44/d39744746c3029f8812c3b19230fe7ce.jpg">
+    <h3>famous Book</h3>
+    <p>Rs.449 pkr</p>
+    <br>  
+  <button style="
+    background-color:#2c7be5;
+    color:white;
+    border:none;
+    padding:10px 16px;
+    border-radius:6px;
+    cursor:pointer;
+    font-size:14px;
+  ">Add to cart</button>
+  </div>
+
+  <div class="product">
+    <img src="https://amaze.pk/cdn/shop/files/10000mAh_1.jpg?v=1742972191">
+    <h3>Nexus poerbank</h3>
+    <p>Rs.7999 pkr</p>
+    <br>  
+  <button style="
+    background-color:#2c7be5;
+    color:white;
+    border:none;
+    padding:10px 16px;
+    border-radius:6px;
+    cursor:pointer;
+    font-size:14px;
+  ">Add to cart</button>
+  </div>
+
+  <div class="product">
+    <img src="https://i.pinimg.com/1200x/07/03/42/0703420ecdfc2a188bf5611553234cbc.jpg">
+    <h3>Women heel shoes</h3>
+    <p>Rs.2499 pkr</p>
+    <br>  
+  <button style="
+    background-color:#2c7be5;
+    color:white;
+    border:none;
+    padding:10px 16px;
+    border-radius:6px;
+    cursor:pointer;
+    font-size:14px;
+  ">Add to cart</button>
+  </div>
+
+  <div class="product">
+    <img src="https://i.pinimg.com/1200x/26/6d/b9/266db94a85c68ca059e4634a5cd2407c.jpg">
+    <h3>Sports Shoes</h3>
+    <p>Rs.4999 pkr</p>
+    <br>  
+  <button style="
+    background-color:#2c7be5;
+    color:white;
+    border:none;
+    padding:10px 16px;
+    border-radius:6px;
+    cursor:pointer;
+    font-size:14px;
+  ">Add to cart</button>
+  </div>
+
+
+  <div class="product">
+    <img src="https://i.pinimg.com/736x/ff/9b/b4/ff9bb43803c0db2599bfc587887199e2.jpg">
+    <h3>Anime wall art painting</h3>
+    <p>Rs.1499 pkr</p>
+    <br>  
+  <button style="
+    background-color:#2c7be5;
+    color:white;
+    border:none;
+    padding:10px 16px;
+    border-radius:6px;
+    cursor:pointer;
+    font-size:14px;
+  ">Add to cart</button>
+  </div>
+
+
+  <div class="product">
+    <img src="https://i.pinimg.com/736x/53/6a/80/536a809c4ca856ccbf56f5a0d0a67d86.jpg">
+    <h3>premium shoes</h3>
+    <p>Rs.4000 pkr</p>
+    <br>  
+  <button style="
+    background-color:#2c7be5;
+    color:white;
+    border:none;
+    padding:10px 16px;
+    border-radius:6px;
+    cursor:pointer;
+    font-size:14px;
+  ">Add to cart</button>
+  </div>
+
+  <div class="product">
+    <img src="https://i.pinimg.com/736x/c0/be/4c/c0be4ce69590e4c36a3c955e46ac182f.jpg">
+    <h3>nike brand shoes</h3>
+    <p>Rs.2999 pkr</p>
+    <br>  
+  <button style="
+    background-color:#2c7be5;
+    color:white;
+    border:none;
+    padding:10px 16px;
+    border-radius:6px;
+    cursor:pointer;
+    font-size:14px;
+  ">Add to cart</button>
+  </div>
+
+  <div class="product">
+    <img src="https://i.pinimg.com/1200x/7b/e7/e4/7be7e44134895be32a3aaf9565c2b1d2.jpg">
+      <h3>Modern shirt pant</h3>
+    <p>Rs.3499 pkr</p>
+    <br>  
+  <button style="
+    background-color:#2c7be5;
+    color:white;
+    border:none;
+    padding:10px 16px;
+    border-radius:6px;
+    cursor:pointer;
+    font-size:14px;
+  ">Add to cart</button>
+  </div>
+
+  <div class="product">
+    <img src="https://i.pinimg.com/736x/8d/ab/8e/8dab8ebdad1f95b83a5daeef0f5fb7d0.jpg">
+    <h3>Nike Air Streetwear Vibes </h3>
+    <p>Rs.6999 pkr</p>
+    <br>  
+  <button style="
+    background-color:#2c7be5;
+    color:white;
+    border:none;
+    padding:10px 16px;
+    border-radius:6px;
+    cursor:pointer;
+    font-size:14px;
+  ">Add to cart</button>
+  </div>
+
+  <div class="product">
+    <img src="https://i.pinimg.com/1200x/fb/35/2e/fb352e9f5af23d53aaefe69bd4a86cb6.jpg">
+    <h3>Animal wall art</h3>
+    <p>Rs.1499 pkr</p>
+    <br>  
+  <button style="
+    background-color:#2c7be5;
+    color:white;
+    border:none;
+    padding:10px 16px;
+    border-radius:6px;
+    cursor:pointer;
+    font-size:14px;
+  ">Add to cart</button>
+  </div>
+
+  <div class="product">
+    <img src="https://i.pinimg.com/736x/c2/fe/0d/c2fe0d23963ada226fc85764ce0a464f.jpg">
+    <h3>Eren yeager wall art</h3>
+    <p>Rs.1999 pkr</p>
+    <br>  
+  <button style="
+    background-color:#2c7be5;
+    color:white;
+    border:none;
+    padding:10px 16px;
+    border-radius:6px;
+    cursor:pointer;
+    font-size:14px;
+  ">Add to cart</button>
+  </div>
+
+  <div class="product">
+    <img src="https://i.pinimg.com/736x/f8/d9/82/f8d982601e73a02b730073d665a0f6d8.jpg">
+    <h3>Goku painting</h3>
+    <p>Rs.1199 pkr</p>
+    <br>  
+  <button style="
+    background-color:#2c7be5;
+    color:white;
+    border:none;
+    padding:10px 16px;
+    border-radius:6px;
+    cursor:pointer;
+    font-size:14px;
+  ">Add to cart</button>
+  </div>
+
+  <div class="product">
+    <img src="https://i.pinimg.com/1200x/64/0c/4e/640c4ede0ea96f7d330223390001c014.jpg">
+    <h3>Psycology of money</h3>
+    <p>Rs 1499 pkr</p>
+    <br>  
+  <button style="
+    background-color:#2c7be5;
+    color:white;
+    border:none;
+    padding:10px 16px;
+    border-radius:6px;
+    cursor:pointer;
+    font-size:14px;
+  ">Add to cart</button>
+  </div>
+
+  <div class="product">
+    <img src="https://i.pinimg.com/1200x/c1/57/a1/c157a176e6f0635a8b8f5dad6528b06b.jpg">
+    <h3>Amlactin (12% lactic acid lotion)</h3>
+    <p>Rs 1499 pkr</p>
+    <br>  
+  <button style="
+    background-color:#2c7be5;
+    color:white;
+    border:none;
+    padding:10px 16px;
+    border-radius:6px;
+    cursor:pointer;
+    font-size:14px;
+  ">Add to cart</button>
+  </div>
+
+  <div class="product">
+    <img src="https://i.pinimg.com/736x/58/82/a5/5882a5a8f09c09c9b1acee35e838b6fe.jpg">
+    <h3>Olay(vitamin C body lotion) </h3>
+    <p>Rs 1499 pkr</p>
+    <br>  
+  <button style="
+    background-color:#2c7be5;
+    color:white;
+    border:none;
+    padding:10px 16px;
+    border-radius:6px;
+    cursor:pointer;
+    font-size:14px;
+  ">Add to cart</button>
+  </div>
+
+  <div class="product">
+    <img src="https://i.pinimg.com/736x/d7/3e/02/d73e02b10cee2d370fb18d5e530f709e.jpg">
+    <h3>Nivea Men's Facewash</h3>
+    <p>Rs 999 pkr</p>
+    <br>  
+  <button style="
+    background-color:#2c7be5;
+    color:white;
+    border:none;
+    padding:10px 16px;
+    border-radius:6px;
+    cursor:pointer;
+    font-size:14px;
+  ">Add to cart</button>
+  </div>
+
+  <div class="product">
+    <img src="https://i.pinimg.com/1200x/9d/34/56/9d34565b1fc0c91064d2a722d9232b93.jpg">
+    <h3>Ego is enemy </h3>
+    <p>Rs 1499 pkr</p>
+    <br>  
+  <button style="
+    background-color:#2c7be5;
+    color:white;
+    border:none;
+    padding:10px 16px;
+    border-radius:6px;
+    cursor:pointer;
+    font-size:14px;
+  ">Add to cart</button>
+  </div>
+
+</section>
+
+<footer>
+  <p>  Thanks for reaching us</p>
+</footer>
+
+</body>
+</html>

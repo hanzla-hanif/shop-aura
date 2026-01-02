@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Cart Page</title>
+
+  <!-- Basic styling (optional but clean) -->
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 60px;
+    }
+
+    nav a {
+      margin-right:0px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 0px;
+    }
+
+    th, td {
+      border: 1px solid #6843fbff;
+      padding: 30px;
+      text-align: center;
+      font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+      font-size: 20px;
+    }
+
+    img {
+      width: 150px;
+    }
+
+    footer {
+      margin-top: 40px;
+      border-top: 10px solid #ccc;
+      padding-top: 20px;
+      padding-bottom: 20px;
+      text-align: center;
+      font-size: 20px;
+      font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    }
+  </style>
+</head>
+<nav>
+  <button>
+    <a href="index.html">Home Page</a>
+  </button>
+  <button>
+    <a href="shopp.html">Products Page</a>
+
+  </button>
+</nav>
+<body style="background-color: rgba(204, 204, 247, 0.61);">
+
+  <!-- ===== HEADER ===== -->
+  <header >
+    <h1 style="background-color:rgba(181, 8, 103, 1);color: rgba(255, 255, 255, 1);text-align: center;padding-top: 20px;padding-bottom: 30px;text-decoration:double;">Your Cart</h1>
+  </header>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav style="text-align: center;background-color: rgb(64, 62, 200);padding-top: 20px;padding-bottom: 20px;border-radius: 10px;">
+    <a style="color:aliceblue">Your Final cart is here</a>
+  </nav>
+
+
+
+  <!-- ===== CART TABLE ===== -->
+  <table><br><br>
+    <thead>
+      <tr style="color:rgb(221, 253, 251);background-color: rgba(31, 166, 7, 1);">
+        <th>Product images</th>
+        <th>Product Names</th>
+        <th>prices</th>
+        <th>Quantity</th>
+        <th>Total</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr>
+        <td style="background-color: white;"><img src="https://i.pinimg.com/1200x/d7/e6/6b/d7e66b5356cc117777254b85acd7e1e5.jpg"></td>
+        <td>premium headphone</td>
+        <td>Rs.3999</td>
+        <td>1</td>
+        <td>Rs.3999</td>
+      </tr>
+
+      <tr>
+        <td style="background-color: white;"><img src="https://i.pinimg.com/1200x/f7/20/0f/f7200f461fb1d3fa1efb16be186a0925.jpg"></td>
+        <td>Wireless gamepad</td>
+        <td>Rs.999</td>
+        <td>2</td>
+        <td>Rs.1998</td>
+      </tr>
+
+      <tr>
+        <td style="background-color: white;"><img src="https://i.pinimg.com/736x/c2/fe/0d/c2fe0d23963ada226fc85764ce0a464f.jpg"></td>
+        <td>Eren yeager wall art </td>
+        <td>Rs.1999</td>
+        <td>1</td>
+        <td>Rs.1999</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <!-- ===== CART TOTAL ===== -->
+  <h3 style="text-align:right;border:3px;padding-right: 10px;">Total Amount=total sum in pkr</h3>
+  
+  <!--taking detail from user-->
+  <body>
+    <form action="index.html" method="post">
+      <label for="title" style="background-color: rgba(31, 203, 12, 1);font-size: large;font-family: 'Times New Roman', Times, serif;text-align: center;border-radius: 20px;padding: 20px;color: rgb(255, 255, 255);">Taking final details </label><br><br><br><br>
+
+        <label for="Name">Enter Name:</label><br><br>
+        <input type="text" id="Name" placeholder="Hanzla Hanif" required><br><br>
+
+        <label for="phone">Mobile number:</label><br><br>
+        <input type="tel" id="phone" placeholder="92-123-12-12-123"><br><br>
+
+        <label for="emil">Enter Email adress:</label><br><br>
+        <input type="email" id="email" placeholder="name@gmail.com" required><br><br><br><br>
+
+      <label for="title" style="background-color: rgba(31, 203, 12, 1);font-size: large;font-family: 'Times New Roman', Times, serif;text-align: center;border-radius: 20px;padding: 20px;color: #ffffffff;">Location Details</label><br><br><br><br>
+
+    
+        <label for="country">Country name:</label><br><br>
+        <input type="text" id="country" placeholder="Pakistan" required><br><br>
+
+        <label for="province">Province:</label><br><br>
+        <input type="text" id="Name" placeholder="Punjab/KPK/BLC/Sindh" required><br><br>
+
+        <label for="district">District name:</label><br><br>
+        <input type="text" id="district" placeholder="Khanewal" required><br><br>
+
+        <label for="city">City:</label><br><br>
+        <input type="text" id="city" placeholder="city" required><br><br>
+
+        <label for="street">Exact adress in your city:</label><br><br>
+        <input type="text" id="street" placeholder="street 1 house no. 1 " required><br><br>
+<br>
+        <label for="title" style="background-color: rgba(31, 203, 12, 1);font-size: large;font-family: 'Times New Roman', Times, serif;text-align: center;border-radius: 20px;padding: 20px;color: #ffffffff;">Payment details</label><br><br>
+        <br>
+        <label for="payment">payment method:</label>
+        <select id="payment">
+          <option value="Credit Card">Credit Card</option>
+          <option value="Easy paisa">Easy paisa</option>
+          <option value="jazz Cash">Jazz cash</option>
+        </select>
+        <br><br>
+        
+
+
+        <form>
+          <h4>How was your experience</h4>
+          <label><input type="radio" name="choice" value="option1">Excellent</label>
+          <label><input type="radio" name="choice" value="option2">Better</label>
+          <label><input type="radio" name="choice" value="option3">Neutral</label>
+          <label><input type="radio" name="choice" value="option4">Bad</label>
+        </form>
+        
+    </form><br>
+      
+
+       <input type="reset">
+       <a href="order.html" input type="submit"></a>
+        <button>
+          <a href="order.html">Submit</a>
+        </button>
+
+
+
+
+  <!--FOOTER-->
+  <footer style="background-color: #80ccf5ff; text-align:center;">
+    Your visit to our website is encouraging. Hope you will enjoy your journey and come again
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Login | ShopAura</title>
+
+  <style>
+    body {
+      margin: 10px;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #497bf1a7, #764ba2);
+      height:100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .box {
+      background: rgba(245, 245, 245, 0.88);
+      width: 320px;
+      padding: 30px;
+      border-radius: 20px;
+      box-shadow: 0 10px 25px rgba(43, 231, 77, 0.2);
+    }
+
+    .box h2 {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    input {
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+      border-radius: 15px;
+      border: 1px solid #08fb38ff;
+    
+    }
+
+    .btn {
+      width: 50%;
+      padding: 8px;
+      border: none;
+      border-radius: 10px;
+      background: #b2f300ff;
+      color: rgb(0, 0, 0);
+      font-size: 16px;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+
+    .btn:hover {
+      background: #840ca8ff;
+      color: white;
+
+    }
+
+    .links {
+      margin-top: 15px;
+      text-align: center;
+    }
+
+    .links a {
+      display: block;
+      margin: 8px 0;
+      text-decoration: none;
+      color: #49541eff;
+      font-weight: bold;
+    }
+
+    .links a:hover {
+      text-decoration: underline;
+      color: blue;
+
+    }
+
+    hr {
+      margin: 20px 0;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="box">
+    <h2>Login</h2>
+
+    <input type="text" placeholder="Username">
+    <input type="password" placeholder="123abc">
+
+    <button class="btn">Login</button>
+
+    <div class="links">
+      <!-- ADMIN & CUSTOMER LINKS -->
+      <a href="admin.html">Login as Admin</a>
+      <a href="index.html">Login as Customer</a>
+    </div>
+
+    <hr>
+
+    <h2>Sign Up</h2>
+
+    <input type="text" placeholder="Full Name">
+    <input type="email" placeholder="Email">
+    <input type="password" placeholder="Create Password">
+
+    <button class="btn">Create Account</button>
+  </div>
+
+</body>
+</html>
